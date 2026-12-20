@@ -1,0 +1,5 @@
+Residue,Physical_ID,SASA_Native_Angstrom2,SASA_PTM_Angstrom2,Delta_SASA_Angstrom2
+MET 172,172,0.01,0.21,0.2
+MET 219,219,0,0,0
+ASN 52,52,82.36,75.46,-6.9
+ASN 193,193,104.75,107.68,2.92
